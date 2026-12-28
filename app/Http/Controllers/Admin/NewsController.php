@@ -52,7 +52,8 @@ class NewsController extends Controller
         $validated = $this->validateNews($request);
 
         if ($request->hasFile('image')) {
-            $validated['image'] = $request->file('image')->store('news', 'public');
+            $disk = (string) config('filesystems.news_disk', 'public');
+            $validated['image'] = $request->file('image')->store('news', $disk);
         }
 
         News::create($validated);
@@ -75,7 +76,8 @@ class NewsController extends Controller
 
         if ($request->hasFile('image')) {
             $oldImage = $news->image;
-            $validated['image'] = $request->file('image')->store('news', 'public');
+            $disk = (string) config('filesystems.news_disk', 'public');
+            $validated['image'] = $request->file('image')->store('news', $disk);
 
             $this->deleteStoredImageIfUnused($oldImage, $news->id);
         } else {
@@ -129,12 +131,17 @@ class NewsController extends Controller
     }
 
     /**
-     * Hapus file gambar di disk public hanya jika bukan aset bawaan public/images/
-     * dan tidak sedang dipakai oleh berita lain.
+     * Hapus file gambar pada disk yang dikonfigurasi hanya jika bukan aset bawaan
+     * public/images/, bukan URL eksternal, dan tidak sedang dipakai oleh berita lain.
      */
     private function deleteStoredImageIfUnused(?string $path, int $ignoreId): void
     {
-        if (! $path || str_starts_with($path, 'images/')) {
+        if (
+            ! $path
+            || str_starts_with($path, 'images/')
+            || str_starts_with($path, 'http://')
+            || str_starts_with($path, 'https://')
+        ) {
             return;
         }
 
@@ -143,8 +150,10 @@ class NewsController extends Controller
             ->where('id', '!=', $ignoreId)
             ->exists();
 
-        if (! $usedElsewhere && Storage::disk('public')->exists($path)) {
-            Storage::disk('public')->delete($path);
+        $disk = (string) config('filesystems.news_disk', 'public');
+
+        if (! $usedElsewhere && Storage::disk($disk)->exists($path)) {
+            Storage::disk($disk)->delete($path);
         }
     }
 }

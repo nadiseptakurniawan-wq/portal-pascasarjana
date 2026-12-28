@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\Storage;
 
 class News extends Model
 {
@@ -39,7 +40,9 @@ class News extends Model
                 return asset($this->image);
             }
 
-            return asset('storage/' . ltrim($this->image, '/'));
+            $disk = (string) config('filesystems.news_disk', 'public');
+
+            return Storage::disk($disk)->url(ltrim($this->image, '/'));
         });
     }
 }
