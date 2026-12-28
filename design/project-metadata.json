@@ -1,0 +1,116 @@
+{
+  "project": {
+    "name": "projects/4436813787909305132",
+    "projectId": "4436813787909305132",
+    "title": "UAS IMK",
+    "visibility": "PRIVATE",
+    "projectType": "DESIGN_V2",
+    "origin": "WEB",
+    "createTime": "2026-12-28T04:18:43.353302Z",
+    "updateTime": "2026-12-28T05:12:08.938551Z",
+    "userRole": "OWNER",
+    "accessType": "RESTRICTED"
+  },
+  "designSystem": {
+    "name": "assets/canvas_node_node_3179287259690964030",
+    "instanceId": "node_3179287259690964030",
+    "displayName": "Portal Sekolah Pascasarjana - Design System",
+    "width": 960,
+    "height": 1440,
+    "exportedFiles": [
+      "design/design-system.json",
+      "design/stitch-design-system.md",
+      "design/components/badge.html",
+      "design/components/button.html",
+      "design/components/card.html",
+      "design/components/table.html",
+      "design/components/typography.html"
+    ]
+  },
+  "screens": [
+    {
+      "order": 1,
+      "title": "Beranda (Desktop 1366px)",
+      "screenName": "projects/4436813787909305132/screens/node_9434295444272073372",
+      "screenId": "node_9434295444272073372",
+      "htmlFileResource": "projects/4436813787909305132/files/node_9434295444272073372",
+      "deviceType": "DESKTOP",
+      "screenType": "DESIGN",
+      "width": 1366,
+      "height": 3996,
+      "canvasPosition": { "x": 1060, "y": 0 },
+      "screenshotAvailable": false,
+      "exportedFile": "design/screens/beranda-desktop.html"
+    },
+    {
+      "order": 2,
+      "title": "Jadwal Seminar (Desktop 1366px)",
+      "screenName": "projects/4436813787909305132/screens/node_3684600029209369073",
+      "screenId": "node_3684600029209369073",
+      "htmlFileResource": "projects/4436813787909305132/files/node_3684600029209369073",
+      "deviceType": "DESKTOP",
+      "screenType": "DESIGN",
+      "width": 1366,
+      "height": 1468,
+      "canvasPosition": { "x": 2526, "y": 0 },
+      "screenshotAvailable": false,
+      "exportedFile": "design/screens/jadwal-seminar-desktop.html"
+    },
+    {
+      "order": 3,
+      "title": "Program S2 & S3 (Desktop 1366px)",
+      "screenName": "projects/4436813787909305132/screens/node_6784466694200908831",
+      "screenId": "node_6784466694200908831",
+      "htmlFileResource": "projects/4436813787909305132/files/node_6784466694200908831",
+      "deviceType": "DESKTOP",
+      "screenType": "DESIGN",
+      "width": 1366,
+      "height": 1596,
+      "canvasPosition": { "x": 1060, "y": 4196 },
+      "screenshotAvailable": false,
+      "exportedFile": "design/screens/program-s2-s3-desktop.html"
+    },
+    {
+      "order": 4,
+      "title": "Beranda (Mobile)",
+      "screenName": "projects/4436813787909305132/screens/node_4040994523520362241",
+      "screenId": "node_4040994523520362241",
+      "htmlFileResource": "projects/4436813787909305132/files/node_4040994523520362241",
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "width": 390,
+      "height": 4500,
+      "canvasPosition": { "x": 2526, "y": 4196 },
+      "screenshotAvailable": false,
+      "exportedFile": "design/screens/beranda-mobile.html"
+    },
+    {
+      "order": 5,
+      "title": "Jadwal Seminar (Mobile)",
+      "screenName": "projects/4436813787909305132/screens/node_12607469724688513193",
+      "screenId": "node_12607469724688513193",
+      "htmlFileResource": "projects/4436813787909305132/files/node_12607469724688513193",
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "width": 390,
+      "height": 1847,
+      "canvasPosition": { "x": 3016, "y": 4196 },
+      "screenshotAvailable": false,
+      "exportedFile": "design/screens/jadwal-seminar-mobile.html"
+    },
+    {
+      "order": 6,
+      "title": "Program S2 & S3 (Mobile)",
+      "screenName": "projects/4436813787909305132/screens/node_14647680983003881686",
+      "screenId": "node_14647680983003881686",
+      "htmlFileResource": "projects/4436813787909305132/files/node_14647680983003881686",
+      "deviceType": "MOBILE",
+      "screenType": "DESIGN",
+      "width": 390,
+      "height": 1909,
+      "canvasPosition": { "x": 3506, "y": 4196 },
+      "screenshotAvailable": false,
+      "exportedFile": "design/screens/program-s2-s3-mobile.html"
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Seminar — Portal Sekolah Pascasarjana</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="172aa46994cdd76f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C6972C',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F3E1',
+        'on-success-container': '#0F4523',
+        'warning': '#8C5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFECD1',
+        'on-warning-container': '#5C3900',
+        'light-primary': '#001531',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102A4C',
+        'light-on-primary-container': '#E0EAFF',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDEA2',
+        'light-on-secondary-container': '#402D00',
+        'light-tertiary': '#251000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#422200',
+        'light-on-tertiary-container': '#FFDCC0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F6',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1B1B1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F2F0F3',
+        'light-inverse-primary': '#B0C7F2',
+        'dark-primary': '#B0C7F2',
+        'dark-on-primary': '#183153',
+        'dark-primary-container': '#102A4C',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#F2BF51',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#B7891E',
+        'dark-on-secondary-container': '#180F00',
+        'dark-tertiary': '#F3BB8A',
+        'dark-on-tertiary': '#4A2804',
+        'dark-tertiary-container': '#422200',
+        'dark-on-tertiary-container': '#FFDCC0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1B1B1E',
+        'dark-surface-container': '#1F2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#485F84',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'section-mobile': '36px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b border-light-primary-container">
+    <div class="max-w-7xl mx-auto px-page-margin min-h-20 py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-md">
+        <div class="w-10 h-10 rounded-sm bg-light-secondary flex items-center justify-center text-light-on-secondary">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Sekolah Pascasarjana</span>
+          <span class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Portal Resmi Program Magister &amp; Doktor</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="flex flex-wrap items-center gap-gutter-md lg:gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="inline-flex items-center min-h-[44px] px-1 font-body text-label-lg text-light-on-primary-container hover:text-light-on-primary border-b-2 border-transparent hover:border-light-secondary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent" data-design-text-token="label-lg">Beranda</a>
+        <a href="../jadwal-seminar-desktop/JadwalSeminarDesktop.html" aria-current="page" class="inline-flex items-center min-h-[44px] px-1 font-body text-label-lg text-light-on-primary border-b-2 border-gold-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent" data-design-text-token="label-lg">Jadwal Seminar</a>
+        <a href="../program-s2-s3-desktop/ProgramS2S3Desktop.html" class="inline-flex items-center min-h-[44px] px-1 font-body text-label-lg text-light-on-primary-container hover:text-light-on-primary border-b-2 border-transparent hover:border-light-secondary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent" data-design-text-token="label-lg">Program S2/S3</a>
+        <a href="../beranda-desktop/BerandaDesktop.html#program-studi" class="inline-flex items-center min-h-[44px] px-1 font-body text-label-lg text-light-on-primary-container hover:text-light-on-primary border-b-2 border-transparent hover:border-light-secondary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent" data-design-text-token="label-lg">Program Studi</a>
+        <a href="../beranda-desktop/BerandaDesktop.html#fasilitas" class="inline-flex items-center min-h-[44px] px-1 font-body text-label-lg text-light-on-primary-container hover:text-light-on-primary border-b-2 border-transparent hover:border-light-secondary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent" data-design-text-token="label-lg">Fasilitas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="bg-light-primary-container text-light-on-primary py-gutter-xl border-b border-gold-accent">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-sm">
+        <span class="font-body text-label-md text-light-secondary-container uppercase" data-design-text-token="label-md">Modul Khusus Agenda Akademik</span>
+        <h1 class="font-headline text-display-lg text-light-on-primary" data-design-text-token="display-lg">Jadwal Seminar Sekolah Pascasarjana</h1>
+        <p class="font-body text-body-lg text-light-on-primary-container max-w-prose" data-design-text-token="body-lg">
+          Daftar lengkap seminar ilmiah, kolokium riset, dan sidang terbuka promosi doktor yang dapat diikuti oleh mahasiswa pascasarjana maupun masyarakat umum.
+        </p>
+      </div>
+    </section>
+
+    <!-- Daftar Seminar -->
+    <section class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <!-- Filter Status -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter Status Seminar">
+            <button type="button" data-filter="all" class="filter-btn min-h-[44px] px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change">Semua Seminar</button>
+            <button type="button" data-filter="dibuka" class="filter-btn min-h-[44px] px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change">Pendaftaran Dibuka</button>
+            <button type="button" data-filter="umum" class="filter-btn min-h-[44px] px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change">Terbuka untuk Umum</button>
+            <button type="button" data-filter="terbatas" class="filter-btn min-h-[44px] px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change">Kuota Terbatas</button>
+            <button type="button" data-filter="selesai" class="filter-btn min-h-[44px] px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change">Selesai</button>
+          </div>
+          <p id="seminar-count" class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Menampilkan 5 agenda seminar</p>
+        </div>
+
+        <!-- COMPONENT: table-standard -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-sm">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-primary text-light-on-primary border-b-2 border-gold-accent">
+              <tr>
+                <th scope="col" class="px-gutter-lg py-4 w-4/12">
+                  <span class="font-body text-label-md uppercase" data-design-text-token="label-md">Nama Seminar &amp; Deskripsi</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-4 w-2/12">
+                  <span class="font-body text-label-md uppercase" data-design-text-token="label-md">Tanggal</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-4 w-2/12">
+                  <span class="font-body text-label-md uppercase" data-design-text-token="label-md">Waktu</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-4 w-2/12">
+                  <span class="font-body text-label-md uppercase" data-design-text-token="label-md">Lokasi</span>
+                </th>
+                <th scope="col" class="px-gutter-lg py-4 w-2/12">
+                  <span class="font-body text-label-md uppercase" data-design-text-token="label-md">Status</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr data-status="dibuka" class="seminar-row hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-lg py-5 align-top">
+                  <p class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Seminar Nasional Ketahanan Pangan Berkelanjutan</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-1.5 leading-relaxed" data-design-text-token="body-md">Pembahasan strategi adaptasi iklim dan inovasi teknologi pertanian bersama guru besar Ilmu Lingkungan.</p>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">15 Januari 2027</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-mono text-mono-sm text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">schedule</span>
+                    <span data-design-text-token="mono-sm">09.00 – 11.30 WIB</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top">
+                  <div class="flex items-start gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Auditorium Lt. 3 Gedung Pascasarjana</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-5 align-top">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container whitespace-nowrap">
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Pendaftaran Dibuka</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-status="umum" class="seminar-row hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-lg py-5 align-top">
+                  <p class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Kolokium Riset Kebijakan Energi Terbarukan</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-1.5 leading-relaxed" data-design-text-token="body-md">Pemaparan hasil penelitian mahasiswa Magister Teknik Sistem Energi mengenai transisi energi daerah.</p>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">22 Januari 2027</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-mono text-mono-sm text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">schedule</span>
+                    <span data-design-text-token="mono-sm">13.30 – 15.30 WIB</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top">
+                  <div class="flex items-start gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Ruang Sidang Utama Lt. 2 &amp; Daring</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-5 align-top">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container whitespace-nowrap">
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Terbuka untuk Umum</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-status="terbatas" class="seminar-row hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-lg py-5 align-top">
+                  <p class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Sidang Terbuka Promosi Doktor Ilmu Manajemen</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-1.5 leading-relaxed" data-design-text-token="body-md">Ujian terbuka disertasi bertopik transformasi tata kelola lembaga keuangan syariah di era digital.</p>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">29 Januari 2027</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-mono text-mono-sm text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">schedule</span>
+                    <span data-design-text-token="mono-sm">10.00 – 12.00 WIB</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top">
+                  <div class="flex items-start gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Ruang Promosi Doktor Gedung B</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-5 align-top">
+                  <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-warning-container text-on-warning-container whitespace-nowrap">
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Kuota Terbatas</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-status="dibuka" class="seminar-row hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-lg py-5 align-top">
+                  <p class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Lokakarya Penulisan Artikel Jurnal Internasional Q1</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-1.5 leading-relaxed" data-design-text-token="body-md">Pendampingan teknis metodologi dan struktur publikasi ilmiah bagi mahasiswa S2 dan S3.</p>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">05 Februari 2027</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-mono text-mono-sm text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">schedule</span>
+                    <span data-design-text-token="mono-sm">09.00 – 14.00 WIB</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top">
+                  <div class="flex items-start gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Lab Riset Digital Lt. 4</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-5 align-top">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-success-container text-on-success-container whitespace-nowrap">
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Pendaftaran Dibuka</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr data-status="selesai" class="seminar-row hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-lg py-5 align-top">
+                  <p class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Simposium Internasional Riset Iklim &amp; Kebijakan Publik</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant mt-1.5 leading-relaxed" data-design-text-token="body-md">Forum tahunan diseminasi hasil riset kolaboratif lintas program studi pascasarjana.</p>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">20 Desember 2026</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top tabular-nums whitespace-nowrap">
+                  <div class="flex items-center gap-gutter-xs font-mono text-mono-sm text-light-on-surface-variant">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0" aria-hidden="true">schedule</span>
+                    <span data-design-text-token="mono-sm">08.30 – 16.00 WIB</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-5 align-top">
+                  <div class="flex items-start gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <span class="material-symbols-outlined text-title-sm text-light-secondary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Auditorium Utama Pascasarjana</span>
+                  </div>
+                </td>
+                <td class="px-gutter-lg py-5 align-top">
+                  <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container-high text-light-on-surface-variant whitespace-nowrap">
+                    <span class="font-body text-label-sm" data-design-text-token="label-sm">Selesai</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-gold-accent">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+      <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-secondary-container text-headline-sm" aria-hidden="true">school</span>
+          <span class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">Sekolah Pascasarjana</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-primary-container max-w-prose leading-relaxed" data-design-text-token="body-md">
+          Jl. Pendidikan Tinggi No. 1, Kampus Terpadu Pascasarjana, Indonesia 55281
+        </p>
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+          Layanan Akademik: Senin – Jumat, 08.00 – 16.00 WIB
+        </p>
+      </div>
+      <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-body text-title-sm text-light-secondary-container uppercase" data-design-text-token="title-sm">Navigasi Portal</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-primary-container">
+          <li><a href="../beranda-desktop/BerandaDesktop.html" class="inline-block py-1 hover:text-light-on-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent">Beranda</a></li>
+          <li><a href="../jadwal-seminar-desktop/JadwalSeminarDesktop.html" class="inline-block py-1 hover:text-light-on-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent">Jadwal Seminar</a></li>
+          <li><a href="../program-s2-s3-desktop/ProgramS2S3Desktop.html" class="inline-block py-1 hover:text-light-on-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-accent">Informasi Program S2/S3</a></li>
+        </ul>
+      </div>
+      <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+        <h3 class="font-body text-title-sm text-light-secondary-container uppercase" data-design-text-token="title-sm">Kontak Institusi</h3>
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">Telepon: (0274) 550-120</p>
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">Pos-el: info@pascasarjana.ac.id</p>
+      </div>
+    </div>
+    <div class="bg-light-primary-container py-gutter-md">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">© 2027 Sekolah Pascasarjana. Hak cipta dilindungi.</p>
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">Portal Informasi Akademik S2 &amp; S3</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const seminarRows = document.querySelectorAll('.seminar-row');
+    const countLabel = document.getElementById('seminar-count');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach((b) => {
+          b.className = 'filter-btn min-h-[44px] px-gutter-md py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-body text-label-lg transition-colors duration-state-change';
+        });
+        btn.className = 'filter-btn min-h-[44px] px-gutter-md py-2 rounded-sm bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change';
+
+        let visibleCount = 0;
+        seminarRows.forEach((row) => {
+          if (filter === 'all' || row.dataset.status === filter) {
+            row.hidden = false;
+            visibleCount++;
+          } else {
+            row.hidden = true;
+          }
+        });
+        countLabel.textContent = `Menampilkan ${visibleCount} agenda seminar`;
+      });
+    });
+  </script>
+
+
+</body></html>
