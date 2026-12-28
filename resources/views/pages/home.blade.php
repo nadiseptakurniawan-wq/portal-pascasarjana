@@ -231,11 +231,13 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md md:gap-gutter-lg items-stretch">
                     @foreach ($newsItems as $news)
                         <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col h-full">
-                            <img
-                                src="{{ asset('images/' . $news['image']) }}"
-                                alt="{{ $news['image_alt'] }}"
-                                class="w-full h-44 object-cover"
-                            >
+                            @if (! empty($news['image_url']))
+                                <img
+                                    src="{{ $news['image_url'] }}"
+                                    alt="{{ $news['image_alt'] }}"
+                                    class="w-full h-44 object-cover"
+                                >
+                            @endif
                             <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-sm flex-1">
                                 <div class="flex flex-col gap-gutter-xs">
                                     <span class="font-body text-label-md text-light-secondary uppercase">{{ $news['category'] }} &bull; {{ $news['date'] }}</span>
