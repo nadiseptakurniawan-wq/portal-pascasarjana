@@ -16,7 +16,7 @@ class AnnouncementController extends Controller
 
         $announcements = Announcement::query()
             ->when($search !== '', function ($query) use ($search): void {
-                $query->where('title', 'like', "%{$search}%");
+                $query->whereRaw('LOWER(title) LIKE ?', ['%' . mb_strtolower($search, 'UTF-8') . '%']);
             })
             ->orderBy('published_at', 'desc')
             ->orderBy('id', 'desc')

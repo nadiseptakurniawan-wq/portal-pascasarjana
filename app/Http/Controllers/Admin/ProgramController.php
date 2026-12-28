@@ -27,7 +27,7 @@ class ProgramController extends Controller
 
         $programs = Program::query()
             ->when($search !== '', function ($query) use ($search): void {
-                $query->where('title', 'like', "%{$search}%");
+                $query->whereRaw('LOWER(title) LIKE ?', ['%' . mb_strtolower($search, 'UTF-8') . '%']);
             })
             ->orderBy('id', 'asc')
             ->paginate(10)

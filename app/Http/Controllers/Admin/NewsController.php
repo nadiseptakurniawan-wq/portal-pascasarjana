@@ -24,7 +24,7 @@ class NewsController extends Controller
 
         $newsItems = News::query()
             ->when($search !== '', function ($query) use ($search): void {
-                $query->where('title', 'like', "%{$search}%");
+                $query->whereRaw('LOWER(title) LIKE ?', ['%' . mb_strtolower($search, 'UTF-8') . '%']);
             })
             ->when($category !== '', function ($query) use ($category): void {
                 $query->where('category', $category);

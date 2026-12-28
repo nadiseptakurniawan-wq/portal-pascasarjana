@@ -30,7 +30,7 @@ class SeminarController extends Controller
 
         $seminars = Seminar::query()
             ->when($search !== '', function ($query) use ($search): void {
-                $query->where('title', 'like', "%{$search}%");
+                $query->whereRaw('LOWER(title) LIKE ?', ['%' . mb_strtolower($search, 'UTF-8') . '%']);
             })
             ->when(array_key_exists($status, self::STATUS_OPTIONS), function ($query) use ($status): void {
                 $query->where('status', $status);
