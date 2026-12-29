@@ -1,0 +1,49 @@
+================================================================================
+DAFTAR LIBRARY, FRAMEWORK, DAN TEKNOLOGI UTAMA
+Proyek : Portal Sekolah Pascasarjana (UAS IMK - Nomor 18)
+Repo   : https://github.com/nadiseptakurniawan-wq/portal-pascasarjana
+================================================================================
+
+[BACKEND]
+- PHP                              : ^8.3 (lingkungan lokal: 8.4.29; produksi Docker: 8.4)
+- Laravel Framework                : ^13.17 (terpasang: 13.49.0)
+- Laravel Tinker                   : ^3.0
+- League Flysystem AWS S3 v3       : ^3.35 (terpasang: 3.35.3 - driver S3-compatible untuk Supabase Storage)
+- AWS SDK for PHP                  : 3.415.6 (dependency dari league/flysystem-aws-s3-v3)
+- Composer                         : 2 (lokal: 2.11.4; produksi Docker: composer:2)
+- Development Dependencies (composer.json require-dev):
+  - FakerPHP/Faker                 : ^1.23
+  - Laravel Pail                   : ^1.2.5
+  - Laravel Pao                    : ^1.0.6
+  - Laravel Pint                   : ^1.27
+  - Mockery                        : ^1.6
+  - Nunomaduro Collision           : ^8.6
+  - PHPUnit                        : ^12.5.12 (lokal: 12.5.51)
+
+[FRONTEND]
+- Blade                            : Templating engine bawaan Laravel 13
+- Tailwind CSS                     : ^4.0.0 (terpasang: 4.3.5)
+- @tailwindcss/vite                : ^4.0.0 (terpasang: 4.3.5)
+- Alpine.js                        : ^3.17.6
+- Vite                             : ^8.0.0 (terpasang: 8.4.6)
+- laravel-vite-plugin              : ^3.1 (terpasang: 3.2.2)
+- concurrently                     : ^10.0.3 (terpasang: 10.1.0)
+- Node.js                          : Lokal v24.19.0; Docker build stage node:22-alpine
+- Google Fonts (via laravel-vite-plugin/fonts & CSS):
+  - Libre Baskerville              : Weight 700
+  - Lato                           : Weights 400, 700
+  - Spline Sans Mono               : Weight 500
+  - Material Symbols Outlined      : Ikon antarmuka (Google Fonts)
+
+[DATABASE]
+- MySQL                            : 8.4.3 (Laragon - database pengembangan lokal)
+- PostgreSQL                       : Supabase (database produksi, Transaction Pooler port 6543, SSL)
+- Supabase Storage                 : S3-compatible API (penyimpanan permanen gambar berita produksi)
+
+[DEPLOYMENT DAN INFRASTRUKTUR]
+- Vercel                           : Container Runtime (hosting produksi)
+- Docker                           : Multi-stage build (Dockerfile)
+- FrankenPHP                       : dunglas/frankenphp:1-php8.4-alpine (PHP application server)
+- Caddy                            : Konfigurasi reverse proxy & static server (Caddyfile)
+- Git & GitHub                     : Version control & repositori kode sumber
+- Desain UI/UX                     : Google Stitch (referensi desain di folder design/)
