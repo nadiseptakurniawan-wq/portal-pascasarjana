@@ -16,7 +16,7 @@ Aplikasi web portal informasi **Sekolah Pascasarjana** yang dibangun sebagai pro
 | **Program Studi** | D3 Teknik Informatika |
 | **Jurusan** | Teknik Elektro |
 | **Perguruan Tinggi** | Politeknik Negeri Banjarmasin |
-| **Mata Kuliah** | WEB – Praktik Interaksi Manusia dan Komputer (IMK) |
+| **Mata Kuliah** | Interaksi Manusia dan Komputer (IMK) |
 | **Tahun** | 2026 |
 
 ---
