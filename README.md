@@ -1,58 +1,155 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Portal Sekolah Pascasarjana
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplikasi web portal informasi **Sekolah Pascasarjana** yang dibangun sebagai proyek Ujian Akhir Semester (UAS) Praktik **Interaksi Manusia dan Komputer (IMK)**. Website ini menyediakan informasi akademik publik tanpa login sekaligus panel administrator untuk mengelola konten secara terstruktur.
 
-## About Laravel
+- **Website Produksi (Online):** https://portal-pascasarjana-omega.vercel.app
+- **Repositori GitHub:** https://github.com/nadiseptakurniawan-wq/portal-pascasarjana
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Identitas Mahasiswa
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+| Komponen | Keterangan |
+| --- | --- |
+| **Nama** | Nadi Septa Kurniawan |
+| **NIM** | C030325092 |
+| **Program Studi** | D3 Teknik Informatika |
+| **Jurusan** | Teknik Elektro |
+| **Perguruan Tinggi** | Politeknik Negeri Banjarmasin |
+| **Mata Kuliah** | WEB – Praktik Interaksi Manusia dan Komputer (IMK) |
+| **Tahun** | 2026 |
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Latar Belakang dan Tujuan
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Sekolah Pascasarjana membutuhkan media informasi berbasis web yang rapi, konsisten, dan responsif agar informasi akademik seperti jadwal seminar, program pendidikan S2/S3, berita, dan pengumuman mudah diakses oleh calon mahasiswa, mahasiswa aktif, dan masyarakat umum.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Tujuan proyek ini adalah:
+1. Menyediakan portal informasi Sekolah Pascasarjana yang dapat diakses publik tanpa login.
+2. Menyediakan panel administrator terproteksi untuk mengelola data seminar, program S2/S3, berita, dan pengumuman.
+3. Menerapkan antarmuka responsif pada ukuran layar desktop (`1366 px`) dan mobile (`360 px`).
+4. Mempublikasikan aplikasi secara online menggunakan Vercel dan Supabase PostgreSQL.
 
-## Agentic Development
+---
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## Fitur Aplikasi
 
-```bash
-composer require laravel/boost --dev
+### Website Publik (Tanpa Login)
+- **Beranda (`/`)**: Hero section, ringkasan program S2 & S3, jadwal seminar terdekat, sambutan pimpinan, visi & misi, berita terbaru, pengumuman resmi, daftar program studi, fasilitas penunjang riset, dan footer.
+- **Jadwal Seminar (`/jadwal-seminar`)**: Daftar lengkap 5+ agenda seminar dengan informasi judul, deskripsi, program studi terkait, tanggal, waktu, lokasi, dan badge status. Dilengkapi filter status interaktif berbasis **Alpine.js** serta tampilan tabel (desktop) dan kartu (mobile).
+- **Program S2 dan S3 (`/program-s2-s3`)**: Informasi detail Program Magister (S2) dan Doktor (S3), akreditasi, persyaratan utama, jumlah program studi, dan 4 tahapan proses pendaftaran.
 
-php artisan boost:install
+### Panel Administrator (Wajib Login)
+- **Login & Logout (`/admin/login`, `/admin/logout`)**: Autentikasi menggunakan `Auth::attempt()`, password hashing (`bcrypt`), proteksi CSRF, regenerasi sesi, dan middleware `auth`.
+- **Dashboard (`/admin/dashboard`)**: Ringkasan jumlah data langsung dari database (`seminars`, `programs`, `news`, `announcements`) beserta tautan navigasi cepat ke seluruh modul CRUD.
+- **CRUD Jadwal Seminar (`/admin/seminars`)**: Tambah, lihat, ubah, hapus, pencarian *case-insensitive*, filter status, dan pagination.
+- **CRUD Program S2/S3 (`/admin/programs`)**: Tambah, lihat, ubah, hapus, pencarian *case-insensitive*, validasi unik (`slug` & `degree`), serta input berulang untuk daftar persyaratan (JSON).
+- **CRUD Berita (`/admin/news`)**: Tambah, lihat, ubah, hapus, pencarian *case-insensitive*, filter kategori, dan unggah gambar (JPEG/PNG/WebP maks. 2 MB) dengan preview.
+- **CRUD Pengumuman (`/admin/announcements`)**: Tambah, lihat, ubah, hapus, pencarian *case-insensitive*, dan pagination.
+
+---
+
+## Teknologi yang Digunakan
+
+- **Backend:** PHP 8.4, Laravel 13, Composer 2, `league/flysystem-aws-s3-v3`
+- **Frontend:** Blade, Tailwind CSS v4, Alpine.js, Vite 8
+- **Tipografi & Ikon:** Google Fonts (`Libre Baskerville`, `Lato`, `Spline Sans Mono`), `Material Symbols Outlined`
+- **Database Lokal:** MySQL 8.4 (Laragon)
+- **Database & Storage Produksi:** Supabase PostgreSQL (Transaction Pooler, SSL) & Supabase Storage (S3-compatible)
+- **Deployment:** Vercel Container Runtime, Docker, FrankenPHP, Caddy
+- **Desain UI/UX & Alat Bantu:** Google Stitch, Stitch MCP, Antigravity IDE, OpenCode
+
+Daftar lengkap library dan versi aktualnya dapat dilihat pada file **[libraries.txt](libraries.txt)**.
+
+---
+
+## Arsitektur Sistem (Ringkas)
+
+Aplikasi menggunakan pola **MVC (Model-View-Controller)** Laravel 13:
+- **Models (`app/Models/`):** `User`, `Seminar`, `Program`, `News`, `Announcement`.
+- **Controllers (`app/Http/Controllers/`):**
+  - Publik: `HomeController`, `SeminarController`, `ProgramController`.
+  - Admin: `Admin\AuthController`, `Admin\DashboardController`, `Admin\SeminarController`, `Admin\ProgramController`, `Admin\NewsController`, `Admin\AnnouncementController`.
+- **Views (`resources/views/`):** Layout induk (`layouts/app.blade.php`, `layouts/admin.blade.php`), komponen reusable (`components/`), halaman publik (`pages/`), dan panel admin (`admin/`).
+- **Penyimpanan Gambar:** Menggunakan konfigurasi `config('filesystems.news_disk', 'public')` sehingga lokal memakai disk `public` (`storage/app/public/news/`) dan produksi memakai disk `s3` (Supabase Storage). Gambar bawaan di `public/images/` tidak terpengaruh.
+
+---
+
+## Struktur Folder Penting
+
+```text
+portal-pascasarjana/
+├── app/                # Controller (publik & admin), Model Eloquent, Artisan Command
+├── resources/          # Blade views, CSS Tailwind v4, JavaScript Alpine.js
+├── routes/             # Definisi route publik dan admin (web.php)
+├── database/           # Migration, seeder, dan factory Laravel
+├── docs/               # PRD, prompt desain/frontend, skema SQL, diagram, dan bukti
+│   ├── bukti/          # 22 screenshot bukti pengerjaan (8 subfolder)
+│   └── diagrams/       # Diagram ERD, Use Case, dan Flowchart (Mermaid)
+├── design/             # Ekspor referensi desain & design system Google Stitch
+├── public/             # Document root, gambar bawaan (public/images/), hasil build Vite
+├── Dockerfile          # Multi-stage build Node + FrankenPHP PHP 8.4
+├── Caddyfile           # Konfigurasi server FrankenPHP/Caddy
+├── vercel.json         # Konfigurasi Vercel Container Runtime
+└── libraries.txt       # Daftar lengkap library dan versi aktual
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+---
 
-## Contributing
+## Cara Instalasi dan Menjalankan Secara Lokal
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+1. **Clone repositori dan masuk ke folder proyek:**
+   ```bash
+   git clone https://github.com/nadiseptakurniawan-wq/portal-pascasarjana.git
+   cd portal-pascasarjana
+   ```
 
-## Code of Conduct
+2. **Install dependensi backend dan frontend:**
+   ```bash
+   composer install
+   npm install
+   ```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+3. **Siapkan file environment:**
+   Salin `.env.example` menjadi `.env`, buat `APP_KEY`, lalu sesuaikan konfigurasi database lokal MySQL Anda pada `.env`:
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+   ```
 
-## Security Vulnerabilities
+4. **Jalankan migration, seeder, dan symbolic link storage:**
+   ```bash
+   php artisan migrate
+   php artisan db:seed
+   php artisan storage:link
+   ```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+5. **Buat akun administrator melalui Artisan Command:**
+   ```bash
+   php artisan admin:create
+   ```
 
-## License
+6. **Build aset frontend dan jalankan server lokal:**
+   ```bash
+   npm run build
+   php artisan serve
+   ```
+   Akses aplikasi di `http://127.0.0.1:8000` (publik) dan `http://127.0.0.1:8000/admin/login` (admin).
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+
+## Dokumentasi Proyek
+
+| Dokumen | Lokasi |
+| --- | --- |
+| Product Requirements Document (PRD) | `docs/PRD.md` |
+| Panduan Proyek | `AGENTS.md` |
+| Prompt Desain Google Stitch | `docs/prompt-desain.md` |
+| Revisi Desain 1 & 2 | `docs/revisi1-desain.md`, `docs/revisi2-desain.md` |
+| Prompt Frontend | `docs/prompt-frontend.md` |
+| Diagram ERD | `docs/diagrams/erd.md` |
+| Use Case Diagram | `docs/diagrams/use-case.md` |
+| Flowchart Sistem | `docs/diagrams/flowchart.md` |
+| Bukti Pengerjaan (22 Screenshot) | `docs/bukti/` |
+| Daftar Library & Versi | `libraries.txt` |
